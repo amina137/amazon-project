@@ -2093,17 +2093,7 @@ body:has(.navbar.floating.visible) .product-gallery {
         min-width: 0;
     }
 
-    /* Disable floating navbar on mobile */
-
-    .navbar.floating,
-    .navbar.floating.visible {
-        position: static;
-        transform: none;
-    }
-
-    header.scrolled {
-        padding-top: 0;
-    }
+ 
 
     /* Breadcrumbs */
 

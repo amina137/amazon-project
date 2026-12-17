@@ -278,6 +278,33 @@ window.addEventListener("scroll", function () {
     }
 
 });
+// Show and hide navigation bar when scrolling
+
+window.addEventListener("scroll", function () {
+
+    const currentScrollY = window.scrollY;
+
+    if (pageHeader.getBoundingClientRect().bottom >= 0) {
+
+        pageHeader.classList.remove("scrolled");
+        navbar.classList.remove("floating", "visible");
+
+    } else {
+
+        pageHeader.classList.add("scrolled");
+        navbar.classList.add("floating");
+
+        if (currentScrollY < lastScrollY) {
+            navbar.classList.add("visible");
+        } else if (currentScrollY > lastScrollY) {
+            navbar.classList.remove("visible");
+        }
+
+    }
+
+    lastScrollY = currentScrollY;
+
+});
 // Related products data
 
 const relatedProducts = [
