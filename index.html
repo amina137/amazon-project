@@ -1,0 +1,1327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+
+        <nav class="navbar">
+
+            <!-- Amazon logo -->
+            <a href="#" class="logo nav-item">
+                <img src="images/amazon-logo.png" alt="Amazon">
+            </a>
+
+            <!-- Delivery location -->
+            <div class="location nav-item">
+                <img src="images/location.png" alt="">
+                <div>
+                    <span class="small-text">Deliver to</span>
+                    <span class="bold-text">Israel</span>
+                </div>
+            </div>
+
+            <!-- Search bar -->
+            <div class="search-bar">
+                <select>
+                    <option>All</option>
+                </select>
+
+                <input type="text" value="laptops">
+
+                <button class="search-button" aria-label="Search">
+                    <img src="images/search.png" alt="">
+                </button>
+            </div>
+
+            <!-- Language -->
+            <div class="language nav-item">
+                <img src="images/usa-flag.png" alt="USA">
+                <strong>EN</strong>
+                <span class="arrow"></span>
+            </div>
+
+            <!-- Account -->
+            <div class="account nav-item">
+                <span class="small-text">Hello, sign in</span>
+                <span class="bold-text">
+                    Account & Lists
+                    <span class="arrow"></span>
+                </span>
+            </div>
+
+            <!-- Orders -->
+            <div class="orders nav-item">
+                <span class="small-text">Returns</span>
+                <span class="bold-text">& Orders</span>
+            </div>
+
+            <!-- Cart -->
+            <div class="cart nav-item">
+                <img src="images/cart.png" alt="">
+                <strong>Cart</strong>
+            </div>
+
+        </nav>
+
+        <!-- Second navigation bar -->
+        <nav class="second-navbar">
+            <a href="#" class="nav-item">
+                <span class="menu-icon">☰</span> All
+            </a>
+            <a href="#" class="nav-item">Prime Video</a>
+            <a href="#" class="nav-item">Customer Service</a>
+            <a href="#" class="nav-item">Today's Deals</a>
+            <a href="#" class="nav-item">Registry</a>
+            <a href="#" class="nav-item">Gift Cards</a>
+            <a href="#" class="nav-item">Sell</a>
+        </nav>
+
+    </header>
+    <!-- Advertisement banner -->
+<section class="advertisement">
+    <a href="#">
+        <span class="ad-title">
+            Get that Chromebook you've been eyeing
+        </span>
+
+        <img src="images/chromebook-banner.png"
+             alt="Chromebook">
+
+        <span class="ad-shop">
+            Shop Chromebooks
+        </span>
+    </a>
+</section>
+
+<div class="sponsored">
+    Sponsored <span class="info-icon">i</span>
+</div>
+
+<!-- Breadcrumb navigation -->
+<nav class="breadcrumb">
+    <a href="#">Electronics</a>
+    <span>›</span>
+
+    <a href="#">Computers & Accessories</a>
+    <span>›</span>
+
+    <a href="#">Computers & Tablets</a>
+    <span>›</span>
+
+    <a href="#">Laptops</a>
+    <span>›</span>
+
+    <a href="#">Traditional Laptops</a>
+</nav>
+<main class="product-container">
+
+    <section class="product-gallery">
+
+        <div class="thumbnails">
+
+            <img src="images/laptop.jpg"
+                 class="thumbnail active" alt="Product">
+
+            <img src="images/laptop2.jpg"
+                 class="thumbnail" alt="Features">
+
+            <img src="images/laptop3.jpg"
+                 class="thumbnail" alt="Design">
+
+            <img src="images/laptop4.jpg"
+                 class="thumbnail" alt="Performance">
+
+            <img src="images/laptop5.jpg"
+                 class="thumbnail" alt="Display">
+
+            <img src="images/laptop6.jpg"
+                 class="thumbnail" alt="AI Features">
+
+            <div class="more-images">
+                <img src="images/laptop7.jpg"
+                     class="thumbnail" alt="More images">
+                <span>10+</span>
+            </div>
+
+        </div>
+
+        <div class="main-image-container">
+
+            <button class="share-button">
+                <img src="images/share.png" alt="Share">
+            </button>
+
+            <div class="image-zoom-area">
+
+    <img src="images/laptop.jpg"
+         id="main-image" alt="ASUS Vivobook">
+
+    <div id="zoom-lens"></div>
+
+</div>
+
+            <a href="#" class="full-view">
+                Click to see full view
+            </a>
+
+        </div>
+        
+
+    </section>
+    <!-- Middle product section -->
+<section class="product-details">
+
+    <!-- ASUS logo and store -->
+    <a href="#" class="brand-logo">
+        <img src="images/asus-logo.png" alt="ASUS">
+    </a>
+
+    <a href="#" class="store-link">
+        Visit the ASUS Store
+    </a>
+
+    <!-- Product title -->
+    <h1 class="product-title">
+        ASUS Vivobook S16 Laptop (2026), 16” 16:10 WUXGA OLED
+        Display, Copilot+ PC, AMD Ryzen™ AI 7 445 Processor,
+        AMD Radeon™ Graphics, 32 GB RAM, 1TB SSD, WiFi 6,
+        Windows 11 Home, Matte Gray, M3607GA-DS79
+    </h1>
+
+    <!-- Product rating -->
+    <div class="product-rating">
+
+        <div class="rating-wrapper">
+
+            <button class="rating-trigger"
+                    title="3.6 out of 5 stars"
+                    aria-expanded="false"
+                    aria-controls="rating-popup">
+
+                <span>3.6</span>
+
+                <span class="rating-stars"></span>
+
+                <span class="rating-arrow"></span>
+
+            </button>
+
+            <!-- Rating popup -->
+            <div class="rating-popup" id="rating-popup" hidden>
+
+                <button class="close-rating"
+                        aria-label="Close">×</button>
+
+                <div class="rating-heading">
+                    <span class="rating-stars"></span>
+                    <strong>3.6 out of 5</strong>
+                </div>
+
+                <p class="global-ratings">
+                    10 global ratings
+                </p>
+
+                <div class="rating-row">
+                    <span>5 star</span>
+                    <div class="rating-bar">
+                        <div class="rating-fill"
+                             style="width: 43%"></div>
+                    </div>
+                    <span>43%</span>
+                </div>
+
+                <div class="rating-row">
+                    <span>4 star</span>
+                    <div class="rating-bar">
+                        <div class="rating-fill"
+                             style="width: 19%"></div>
+                    </div>
+                    <span>19%</span>
+                </div>
+
+                <div class="rating-row">
+                    <span>3 star</span>
+                    <div class="rating-bar">
+                        <div class="rating-fill"
+                             style="width: 15%"></div>
+                    </div>
+                    <span>15%</span>
+                </div>
+
+                <div class="rating-row zero-rating">
+                    <span>2 star</span>
+                    <div class="rating-bar">
+                        <div class="rating-fill"
+                             style="width: 0%"></div>
+                    </div>
+                    <span>0%</span>
+                </div>
+
+                <div class="rating-row">
+                    <span>1 star</span>
+                    <div class="rating-bar">
+                        <div class="rating-fill"
+                             style="width: 23%"></div>
+                    </div>
+                    <span>23%</span>
+                </div>
+
+                <div class="reviews-link">
+                    <a href="#reviews">
+                        See customer reviews ›
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <a href="#reviews" class="rating-count">(10)</a>
+
+    </div>
+
+    <hr class="product-divider">
+
+    <!-- Delivery message -->
+    <p class="delivery-message">
+        This item cannot be shipped to your selected
+        delivery location. Please choose a different
+        delivery location.
+    </p>
+    <!-- Product configuration -->
+<div class="set-name">
+    Set name:
+    <strong id="selected-set">16” | AI 7 445 | 32GB</strong>
+</div>
+
+<div class="set-options">
+
+    <!-- 32GB option -->
+    <button type="button" class="set-option selected"
+            data-ram="32GB" aria-pressed="true">
+
+        <div class="option-title">
+            16” | AI 7<br>
+            445 | 32GB
+        </div>
+
+        <div class="option-price">
+            3 options from<br>
+            ILS 3,590.95
+        </div>
+
+    </button>
+
+    <!-- 16GB option -->
+    <button type="button" class="set-option"
+            data-ram="16GB" aria-pressed="false">
+
+        <div class="option-title">
+            16” | AI 7<br>
+            445 | 16GB
+        </div>
+
+        <div class="option-price">
+            3 options from<br>
+            ILS 2,984.47
+        </div>
+
+    </button>
+
+</div>
+<!-- Product specifications -->
+
+<div class="product-specifications">
+  
+
+    <table class="specifications-table">
+
+        <tr>
+            <th>Brand</th>
+            <td>ASUS</td>
+        </tr>
+
+        <tr>
+            <th>Model Name</th>
+            <td>M3607GA-DS79</td>
+        </tr>
+
+        <tr>
+            <th>Screen Size</th>
+            <td>16 inches</td>
+        </tr>
+
+        <tr>
+            <th>Color</th>
+            <td>Gray</td>
+        </tr>
+
+        <tr>
+            <th>Hard Disk Size</th>
+            <td>1 TB</td>
+        </tr>
+
+        <tr>
+            <th>CPU Model</th>
+            <td>Ryzen AI 7</td>
+        </tr>
+
+        <tr>
+            <th>
+                Ram Memory Installed
+                <span class="extra-spec" hidden>Size</span>
+            </th>
+            <td>32 MB</td>
+        </tr>
+
+        <!-- Hidden specifications -->
+
+        <tr class="extra-spec" hidden>
+            <th>Operating System</th>
+            <td>Windows 11 Home</td>
+        </tr>
+
+        <tr class="extra-spec" hidden>
+            <th>Special Feature</th>
+            <td>HD Audio, Portable, Webcam</td>
+        </tr>
+
+        <tr class="extra-spec" hidden>
+            <th>Graphics Card Description</th>
+            <td>Integrated</td>
+        </tr>
+
+    </table>
+    
+
+    <!-- See more / See less -->
+
+    <button type="button" id="see-more" aria-expanded="false">
+    <span class="spec-arrow"></span>
+    <span id="see-more-text">See more</span>
+</button>
+
+</div>
+<!-- About this item -->
+
+<section class="about-item">
+
+    <h2>About this item</h2>
+
+    <ul>
+        <li>
+            Performance You Can Rely On ASUS Vivobook S16 delivers
+            smooth intelligent performance powered by the AMD Ryzen
+            AI 7 445 processor and Windows 11 Home ensuring fast and
+            responsive everyday computing. As a Copilot+ PC with up
+            to 50 TOPS of NPU performance 1 TB of storage and 32 GB
+            of memory multitasking feels effortless giving you a calm
+            and confident edge wherever your day takes you.
+        </li>
+
+        <li>
+            Modern, Minimal, Refined Sleek, modern, and ultra-portable,
+            ASUS Vivobook S16 features a clean, minimalist design
+            that’s just 3.75 lbs and 0.63 inches thin, delivering
+            effortless style without sacrificing power.
+        </li>
+
+        <li>
+            AI That Works Copilot+ PC performance delivers fast
+            on-device AI with up to 50 TOPS, keeping your tasks
+            running seamlessly. Writing, organizing, searching,
+            and creative work all feel effortless, giving you
+            intelligent assistance wherever your day takes you.
+        </li>
+
+        <li>
+            Immersive OLED Clarity Enjoy stunning visuals on the
+            16" 16:10 WUXGA (1920×1200) OLED display, delivering deep
+            contrast, vivid detail, and smooth, immersive viewing.
+            The narrow-border design enhances the screen’s spacious
+            feel, creating a more engaging and visually rich
+            experience for work, study, or entertainment.
+        </li>
+
+        <li>
+            Stay Powered, Stay Productive Enjoy up to 21 hours of
+            uninterrupted use with the 70Wh battery and leave
+            battery worries behind. Fast charge gives you 60% in
+            49 minutes, keeping your day flowing with effortless
+            ease. *Battery life tested using a 1080p Video Playback
+            scenario under controlled conditions. Actual results
+            may vary.
+        </li>
+
+        <li>
+            Smart, Built-In Protection Stay protected with smart
+            security features, including quick Windows Hello
+            sign-ins, an IR FHD camera for secure access, and a
+            physical privacy shutter for added peace of mind.
+        </li>
+
+        <li>
+            Sound Made for Your Moments Enjoy richer, more immersive
+            sound with Dolby Atmos, while ASUS Audio Booster adds
+            extra clarity and volume. The built-in speaker fills
+            your space with vibrant audio, and the array microphone
+            captures your voice naturally, enhancing your everyday
+            listening experience.
+        </li>
+
+        <li>
+            Leave the Hubs Behind ASUS Vivobook S16 gives you all
+            the essential ports you need, including two USB 3.2
+            Gen 1 Type-C ports, two USB 3.2 Gen 1 Type-A ports,
+            an HDMI 2.1 TMDS port, and a 3.5 mm audio jack, so
+            you can plug in and go without carrying extra hubs.
+            It’s simple, seamless, and ready for your on-the-go
+            lifestyle.
+        </li>
+    </ul>
+
+    <div class="more-product-details">
+        <span>›</span>
+        <a href="#product-information">
+            See more product details
+        </a>
+    </div>
+
+    <div class="report-product">
+    <img src="https://m.media-amazon.com/images/S/sash//vfyy_4zFgJkmREP.svg"
+         alt="">
+
+    <a href="#">
+        Report an issue with this product or seller
+    </a>
+</div>
+</section>
+<!-- Sponsored HP advertisement -->
+
+<div class="hp-advertisement">
+
+    <div class="hp-ad-card">
+
+        <!-- Video section -->
+        <div class="hp-ad-media">
+
+            <video id="hp-ad-video"
+                   src="images/hp-ad.mp4"
+                   poster="images/hp-ad.jpg"
+                   autoplay muted loop playsinline>
+            </video>
+
+            <button type="button" id="hp-play-pause"
+                    aria-label="Pause video">
+                ❚❚
+            </button>
+
+        </div>
+
+        <!-- Product information -->
+        <div class="hp-ad-details">
+
+            <a href="https://www.amazon.com/dp/B0FRJ1SGZL"
+               class="hp-ad-title">
+                HP 15.6” Omnibook Next Gen AI Laptop, 16GB RAM,
+                1TB Cloud Storage and 128GB Storage, Intel Quad-...
+            </a>
+
+            <!-- Rating -->
+            <div class="hp-ad-rating">
+                <span>4.4</span>
+                <span class="hp-ad-stars"></span>
+                <span class="hp-rating-count">610</span>
+            </div>
+
+            <!-- Discount -->
+            <div class="hp-ad-discount">
+                <span class="discount-label">38% off</span>
+                <span class="limited-deal">Limited time deal</span>
+            </div>
+
+            <!-- Price -->
+            <div class="hp-ad-prices">
+
+                <span class="hp-price">
+                    <sup>$</sup>499<sup>98</sup>
+                </span>
+
+                <span class="hp-old-price">$799.99</span>
+
+                <img src="images/prime-logo.png"
+                     class="prime-logo" alt="Prime">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="hp-sponsored">
+        Sponsored <span class="info-icon">i</span>
+    </div>
+
+</div>
+</section>
+<!-- Right product section -->
+
+<aside class="product-sidebar">
+
+    <!-- Delivery information -->
+
+    <div class="delivery-box">
+
+        <p class="shipping-warning">
+            This item cannot be shipped to your
+            selected delivery location.
+            Please choose a different
+            delivery location.
+        </p>
+
+        <a href="#" class="delivery-location">
+
+            <img src="images/location2.png" alt="">
+
+            <span>Deliver to Israel</span>
+
+        </a>
+
+        <hr>
+
+        <button type="button" class="add-to-list">
+            Add to List
+        </button>
+
+    </div>
+
+    <!-- Sponsored laptop advertisement -->
+
+    <div class="sidebar-advertisement">
+
+        <div class="sidebar-ad-card">
+
+            <a href="#" class="sidebar-ad-image">
+                <img src="images/sponsored-laptop.webp"
+                     alt="17.6 Inch Laptop">
+            </a>
+
+            <a href="#" class="sidebar-ad-title">
+                17.6 Inch Laptop, i5-1038NG7, 1...
+            </a>
+
+            <div class="sidebar-ad-rating">
+
+                <span>5.0</span>
+
+                <span class="sidebar-ad-stars">★★★★★</span>
+
+                <span class="sidebar-rating-count">4</span>
+
+            </div>
+
+            <div class="sidebar-ad-price">
+
+                <span class="sidebar-price">
+                    <sup>ILS</sup>2,095<sup>16</sup>
+                </span>
+
+                <img src="images/prime-logo.png"
+                     class="sidebar-prime" alt="Prime">
+
+            </div>
+
+        </div>
+
+        <div class="sidebar-sponsored">
+            Sponsored <span class="info-icon">i</span>
+        </div>
+
+    </div>
+
+</aside>
+
+    <div id="zoom-result"></div>
+
+</main>
+<!-- Products related to this item -->
+
+<section class="related-products">
+
+    <div class="related-header">
+
+        <div class="related-heading">
+            <h2>Products related to this item</h2>
+
+            <span class="related-sponsored">
+                Sponsored <span class="info-icon">i</span>
+            </span>
+        </div>
+
+        <span id="related-page">Page 1 of 10</span>
+
+    </div>
+
+    <div class="related-carousel">
+
+        <button type="button" class="carousel-arrow"
+                id="related-prev" aria-label="Previous page">
+            <span class="left-arrow"></span>
+        </button>
+
+        <div id="related-list"></div>
+
+        <button type="button" class="carousel-arrow"
+                id="related-next" aria-label="Next page">
+            <span class="right-arrow"></span>
+        </button>
+
+    </div>
+
+</section>
+ <!-- Top rated similar items -->
+
+<section class="related-products similar-products">
+
+    <div class="related-header">
+
+        <div class="related-heading">
+            <h2>Top rated similar items</h2>
+        </div>
+
+        <span id="similar-page">Page 1 of 2</span>
+
+    </div>
+
+    <div class="related-carousel">
+
+        <button type="button" class="carousel-arrow"
+                id="similar-prev" aria-label="Previous page">
+            <span class="left-arrow"></span>
+        </button>
+
+        <div id="similar-list"></div>
+
+        <button type="button" class="carousel-arrow"
+                id="similar-next" aria-label="Next page">
+            <span class="right-arrow"></span>
+        </button>
+
+    </div>
+
+</section>   
+<!-- Based on your recent shopping trends -->
+
+<section class="related-products similar-products trending-products">
+
+    <div class="related-header">
+
+        <div class="related-heading">
+            <h2>Based on your recent shopping trends</h2>
+        </div>
+
+        <span id="trending-page">Page 1 of 6</span>
+
+    </div>
+
+    <div class="related-carousel">
+
+        <button type="button" class="carousel-arrow"
+                id="trending-prev" aria-label="Previous page">
+            <span class="left-arrow"></span>
+        </button>
+
+        <div id="trending-list"></div>
+
+        <button type="button" class="carousel-arrow"
+                id="trending-next" aria-label="Next page">
+            <span class="right-arrow"></span>
+        </button>
+
+    </div>
+
+</section>
+<!-- Product Description -->
+
+<section class="product-description">
+
+    <h2>Product Description</h2>
+
+    <p>
+        Experience effortless productivity with the ASUS Vivobook S16
+        Copilot+ PC, powered by the AMD Ryzen™ AI 7 445 processor
+        with an integrated NPU delivering up to 50 TOPS of AI
+        performance. Paired with Windows 11 Home, a long-lasting
+        70 Wh battery, and a stunning WUXGA OLED display, it offers
+        smooth performance, vivid visuals, and rich audio, all within
+        a sleek, modern design for work, study, and entertainment.
+    </p>
+
+</section>
+<!-- Product information -->
+
+<section class="product-information" id="product-information">
+
+    <h2>Product information</h2>
+
+    <div class="information-grid">
+
+        <!-- LEFT COLUMN -->
+
+        <div class="information-column">
+
+            <!-- Additional details -->
+
+            <details class="info-category">
+                <summary>Additional details</summary>
+
+                <table class="info-table">
+                    <tr>
+                        <th>Color</th>
+                        <td>Gray</td>
+                    </tr>
+                    <tr>
+                        <th>Hard-Drive Size</th>
+                        <td>1 TB</td>
+                    </tr>
+                    <tr>
+                        <th>Operating System</th>
+                        <td>Windows 11 Home</td>
+                    </tr>
+                    <tr>
+                        <th>Other Special Features of the Product</th>
+                        <td>HD Audio, Portable, Webcam</td>
+                    </tr>
+                    <tr>
+                        <th>Graphics Description</th>
+                        <td>Integrated</td>
+                    </tr>
+                    <tr>
+                        <th>Graphics Coprocessor</th>
+                        <td>Radeon Graphics</td>
+                    </tr>
+                    <tr>
+                        <th>Hard Disk Description</th>
+                        <td>SSD</td>
+                    </tr>
+                    <tr>
+                        <th>Item Weight</th>
+                        <td>6.14 pounds</td>
+                    </tr>
+                    <tr>
+                        <th>Video Processor</th>
+                        <td>AMD</td>
+                    </tr>
+                    <tr>
+                        <th>Specific Uses For Product</th>
+                        <td>Personal</td>
+                    </tr>
+                    <tr>
+                        <th>Form Factor</th>
+                        <td>Notebook</td>
+                    </tr>
+                    <tr>
+                        <th>Graphics Ram Type</th>
+                        <td>DDR5 SDRAM</td>
+                    </tr>
+                    <tr>
+                        <th>Item Dimensions L x W x Thickness</th>
+                        <td>14.06"L x 0.7"W x 9.87"Th</td>
+                    </tr>
+                    <tr>
+                        <th>Chipset Type</th>
+                        <td>445</td>
+                    </tr>
+                    <tr>
+                        <th>Optical Storage Device</th>
+                        <td>No Information Available</td>
+                    </tr>
+                    <tr>
+                        <th>Video Output</th>
+                        <td>HDMI</td>
+                    </tr>
+                    <tr>
+                        <th>Operating System Family</th>
+                        <td>Windows</td>
+                    </tr>
+                </table>
+            </details>
+
+            <!-- Display -->
+
+            <details class="info-category">
+                <summary>Display</summary>
+
+                <table class="info-table">
+                    <tr>
+                        <th>Screen Size</th>
+                        <td>16 inches</td>
+                    </tr>
+                    <tr>
+                        <th>Resolution</th>
+                        <td>1920 x 1200</td>
+                    </tr>
+                    <tr>
+                        <th>Native Resolution</th>
+                        <td>1920 x 1200 pixels</td>
+                    </tr>
+                    <tr>
+                        <th>Display Type</th>
+                        <td>OLED</td>
+                    </tr>
+                    <tr>
+                        <th>Display Resolution Maximum</th>
+                        <td>1920x1200 pixels</td>
+                    </tr>
+                    <tr>
+                        <th>Display Technology</th>
+                        <td>OLED</td>
+                    </tr>
+                    <tr>
+                        <th>Display Maximum Resolution</th>
+                        <td>1920 x 1200</td>
+                    </tr>
+                </table>
+            </details>
+
+            <!-- Memory -->
+
+           <details class="info-category">
+    <summary>Memory</summary>
+
+    <table class="info-table">
+        <tr>
+            <th>RAM Memory Installed</th>
+            <td>32 MB</td>
+        </tr>
+        <tr>
+            <th>RAM Memory Technology</th>
+            <td>DDR5</td>
+        </tr>
+        <tr>
+            <th>Ram Memory Maximum Size</th>
+            <td>32 MB</td>
+        </tr>
+        <tr>
+            <th>RAM Type</th>
+            <td>DDR5 RAM</td>
+        </tr>
+        <tr>
+            <th>Cache Memory Installed Size</th>
+            <td>14 MB</td>
+        </tr>
+        <tr>
+            <th>RAM Memory Slot Total Count</th>
+            <td>1</td>
+        </tr>
+        <tr>
+            <th>RAM Size</th>
+            <td>32 GB</td>
+        </tr>
+        <tr>
+            <th>Memory Storage Capacity</th>
+            <td>1 TB</td>
+        </tr>
+    </table>
+</details>
+
+            <!-- Ports & Slots -->
+
+            <details class="info-category">
+                <summary>Ports & Slots</summary>
+
+                <table class="info-table">
+                    <tr>
+                        <th>Total Usb Ports</th>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                        <th>Hardware Interface</th>
+                        <td>Bluetooth, HDMI, USB, USB Type C</td>
+                    </tr>
+                    <tr>
+                        <th>Number of Ports</th>
+                        <td>6</td>
+                    </tr>
+                    <tr>
+                        <th>Total Number of HDMI Ports</th>
+                        <td>1</td>
+                    </tr>
+                </table>
+            </details>
+
+            <!-- Warranty & Support -->
+
+            <div class="warranty-support">
+
+                <h3>Warranty & Support</h3>
+
+                <p>
+                    Amazon.com Return Policy: You may return any new
+                    computer purchased from Amazon.com that is
+                    "dead on arrival," arrives in damaged condition,
+                    or is still in unopened boxes, for a full refund
+                    within 30 days of purchase. Amazon.com reserves
+                    the right to test "dead on arrival" returns and
+                    impose a customer fee equal to 15 percent of the
+                    product sales price if the customer misrepresents
+                    the condition of the product. Any returned
+                    computer that is damaged through customer misuse,
+                    is missing parts, or is in unsellable condition
+                    due to customer tampering will result in the
+                    customer being charged a higher restocking fee
+                    based on the condition of the product.
+                    Amazon.com will not accept returns of any desktop
+                    or notebook computer more than 30 days after you
+                    receive the shipment. New, used, and refurbished
+                    products purchased from Marketplace vendors are
+                    subject to the returns policy of the individual vendor.
+                </p>
+
+            </div>
+
+            <!-- Feedback -->
+
+            <div class="product-feedback">
+
+                <h3>Feedback</h3>
+
+                <p>
+                    Would you like to
+                    <button type="button" class="feedback-link">
+                        tell us about a lower price?
+                        <span class="feedback-arrow"></span>
+                    </button>
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT COLUMN -->
+
+        <div class="information-column">
+
+            <!-- Processor -->
+
+            <details class="info-category">
+                <summary>Processor</summary>
+
+                <table class="info-table">
+                    <tr>
+                        <th>Processor Series</th>
+                        <td>Ryzen AI 7</td>
+                    </tr>
+                    <tr>
+                        <th>Processor Speed</th>
+                        <td>4.6 GHz</td>
+                    </tr>
+                    <tr>
+                        <th>Processor Count</th>
+                        <td>6</td>
+                    </tr>
+                    <tr>
+                        <th>Processor Brand</th>
+                        <td>AMD</td>
+                    </tr>
+                    <tr>
+                        <th>CPU Model Number</th>
+                        <td>AMD Ryzen™ AI 7 445</td>
+                    </tr>
+                    <tr>
+                        <th>CPU Model Generation</th>
+                        <td>AMD Ryzen™ AI 7 445</td>
+                    </tr>
+                    <tr>
+                        <th>CPU Model Speed Maximum</th>
+                        <td>4.6 GHz</td>
+                    </tr>
+                </table>
+            </details>
+
+            <!-- Item details -->
+
+            <details class="info-category">
+                <summary>Item details</summary>
+
+                <table class="info-table">
+                    <tr>
+                        <th>Brand</th>
+                        <td>ASUS</td>
+                    </tr>
+                    <tr>
+                        <th>Model Name</th>
+                        <td>M3607GA-DS79</td>
+                    </tr>
+                    <tr>
+                        <th>Model Year</th>
+                        <td>2026</td>
+                    </tr>
+                    <tr>
+                        <th>Model Number</th>
+                        <td>M3607GA-DS79</td>
+                    </tr>
+                    <tr>
+                        <th>Built-In Media</th>
+                        <td>AC Adapter, Laptop User Guide, M3607GA-DS79</td>
+                    </tr>
+                    <tr>
+                        <th>Manufacturer</th>
+                        <td>ASUS</td>
+                    </tr>
+                    <tr>
+                        <th>Unit Count</th>
+                        <td>1 Count</td>
+                    </tr>
+                    <tr>
+                        <th>UPC</th>
+                        <td>199291338173</td>
+                    </tr>
+                    <tr>
+                        <th>Number of Items</th>
+                        <td>1</td>
+                    </tr>
+                    <tr>
+                        <th>Model Series</th>
+                        <td>Vivobook S16</td>
+                    </tr>
+                    <tr>
+                        <th>Number of Packs</th>
+                        <td>1</td>
+                    </tr>
+                    <tr>
+                        <th>Item Length</th>
+                        <td>0.7 inches</td>
+                    </tr>
+                    <tr>
+                        <th>Warranty Description</th>
+                        <td>1 year</td>
+                    </tr>
+                    <tr>
+                        <th>Mfr Part Number</th>
+                        <td>M3607GA-DS79</td>
+                    </tr>
+                    <tr>
+                        <th>Best Sellers Rank</th>
+                        <td>
+                            #4,906 in Computers & Accessories
+                            (<a href="#">See Top 100 in Computers & Accessories</a>)
+                            <br>
+                            #533 in
+                            <a href="#">Traditional Laptop Computers</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>ASIN</th>
+                        <td>B0GWFX7BY3</td>
+                    </tr>
+                    <tr>
+                        <th>Customer Reviews</th>
+                        <td>
+                            <div class="info-review-rating">
+                                3.6
+                                <span class="rating-stars"></span>
+                                <a href="#reviews">(10)</a>
+                            </div>
+                            3.6 out of 5 stars
+                        </td>
+                    </tr>
+                </table>
+            </details>
+
+            <!-- Connectivity -->
+
+            <details class="info-category">
+                <summary>Connectivity</summary>
+
+                <table class="info-table">
+                    <tr>
+                        <th>Connectivity Technology</th>
+                        <td>Bluetooth, HDMI, USB, Wi-Fi</td>
+                    </tr>
+                    <tr>
+                        <th>Wireless Technology</th>
+                        <td>Bluetooth, Wi-Fi</td>
+                    </tr>
+                    <tr>
+                        <th>Wireless Compatibility</th>
+                        <td>802.11ax</td>
+                    </tr>
+                </table>
+            </details>
+
+            <!-- Battery -->
+
+            <details class="info-category">
+                <summary>Battery</summary>
+
+                <table class="info-table">
+                    <tr>
+                        <th>Battery Cell Type</th>
+                        <td>Lithium Ion</td>
+                    </tr>
+                    <tr>
+                        <th>Number Of Cells</th>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                        <th>Lithium-Battery Energy Content</th>
+                        <td>70 watt-hours</td>
+                    </tr>
+                </table>
+            </details>
+
+            <!-- Input Devices -->
+
+            <details class="info-category">
+                <summary>Input Devices</summary>
+
+                <table class="info-table">
+                    <tr>
+                        <th>Human-Interface Input</th>
+                        <td>Touch Pad</td>
+                    </tr>
+                    <tr>
+                        <th>Keyboard Layout</th>
+                        <td>QWERTY</td>
+                    </tr>
+                </table>
+            </details>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- Videos section -->
+
+<section class="product-videos" id="product-videos">
+
+    <h2>Videos</h2>
+
+    <p>
+        Help others learn more about this product by uploading a video!
+    </p>
+
+    <button type="button" class="upload-video">
+        Upload your video
+    </button>
+
+</section>
+<!-- From the manufacturer -->
+
+<section class="manufacturer-section" id="manufacturer">
+
+    <h2>From the manufacturer</h2>
+
+    <div class="manufacturer-images">
+
+        <img src="https://m.media-amazon.com/images/S/aplus-media-library-service-media/003b0ea9-68dd-48e3-b45a-95e65e904b2e.__CR0,0,970,600_PT0_SX970_V1___.jpg"
+             alt="ASUS Vivobook S16">
+
+        <img src="https://m.media-amazon.com/images/S/aplus-media-library-service-media/e3fb62cf-cb49-4ce1-be44-8223e4e59af6.__CR0,0,970,600_PT0_SX970_V1___.jpeg"
+             alt="ASUS Vivobook features">
+
+        <img src="https://m.media-amazon.com/images/S/aplus-media-library-service-media/e6d553cb-39c7-48c0-b7d9-e52c786077d7.__CR0,0,970,600_PT0_SX970_V1___.jpeg"
+             alt="ASUS Vivobook performance">
+
+        <img src="https://m.media-amazon.com/images/S/aplus-media-library-service-media/f4e25ac6-84f5-4737-a1da-f90735382df1.__CR0,0,970,600_PT0_SX970_V1___.jpg"
+             alt="ASUS Vivobook product details">
+
+        <img src="https://m.media-amazon.com/images/S/aplus-media-library-service-media/68db1f26-9910-44e3-9d10-22f2e416ac36.__CR0,0,970,600_PT0_SX970_V1___.jpg"
+             alt="ASUS Vivobook additional features">
+
+    </div>
+
+</section>
+<!-- What's in the box -->
+
+<section class="box-contents">
+
+    <h2>What's in the box</h2>
+
+    <ul>
+        <li>M3607GA-DS79</li>
+        <li>Laptop User Guide</li>
+        <li>AC Adapter</li>
+    </ul>
+
+</section>
+
+<!-- Top Brand -->
+
+<section class="top-brand">
+
+    <h2>Top Brand: ASUS</h2>
+
+    <div class="brand-benefits">
+
+        <div class="brand-benefit">
+            <h3>Highly Rated</h3>
+            <p>100K+ customers rate items from this brand highly</p>
+        </div>
+
+        <div class="brand-benefit">
+            <h3>Trending</h3>
+            <p>100K+ orders for this brand in past 3 months</p>
+        </div>
+
+        <div class="brand-benefit">
+            <h3>Low Returns</h3>
+            <p>Customers usually keep items from this brand</p>
+        </div>
+
+    </div>
+
+</section>
+<script src="script.js"></script>
+<!-- Amazon footer -->
+
+<footer class="amazon-footer">
+
+    <!-- Back to top -->
+
+    <button type="button" id="back-to-top">
+        Back to top
+    </button>
+
+    <!-- Footer information -->
+
+    <div class="footer-bottom">
+
+        <nav class="footer-links">
+
+            <a href="#">Customer Service</a>
+
+            <a href="#">About Amazon</a>
+
+            <a href="#">Product Recalls</a>
+
+            <a href="#">Conditions of Use</a>
+
+            <a href="#">Privacy Notice</a>
+
+            <a href="#">Consumer Health Data Privacy Disclosure</a>
+
+            <a href="#" class="privacy-choices">
+                Your Ads Privacy Choices
+                <img src="images/image.png" alt="">
+            </a>
+
+        </nav>
+
+        <p class="footer-copyright">
+            © 1996-2026, Amazon.com, Inc. or its affiliates
+        </p>
+
+    </div>
+
+</footer>
+</body>
+</html>
