@@ -2049,3 +2049,351 @@ body:has(.navbar.floating.visible) .product-gallery {
 .amazon-footer {
     margin-bottom: 40px;
 }
+/* =========================================
+   Responsive design - Mobile and tablets
+   ========================================= */
+
+@media screen and (max-width: 768px) {
+
+    html,
+    body {
+        width: 100%;
+        min-width: 0;
+        margin: 0;
+    }
+
+    /* Navigation bar */
+
+    header {
+        min-width: 0;
+    }
+
+    .navbar {
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+        height: auto;
+        min-width: 0;
+        padding: 8px;
+        gap: 8px;
+        box-sizing: border-box;
+    }
+
+    .navbar .search-bar,
+    .navbar .nav-search,
+    .navbar form {
+        order: 10;
+        flex: 1 1 100%;
+        width: 100%;
+        min-width: 0;
+        margin: 0;
+    }
+
+    .navbar input {
+        min-width: 0;
+    }
+
+    /* Disable floating navbar on mobile */
+
+    .navbar.floating,
+    .navbar.floating.visible {
+        position: static;
+        transform: none;
+    }
+
+    header.scrolled {
+        padding-top: 0;
+    }
+
+    /* Breadcrumbs */
+
+    .breadcrumb {
+        padding: 12px;
+        font-size: 11px;
+        white-space: normal;
+    }
+
+    /* Main product layout */
+
+    .product-container {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+        padding: 12px;
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    /* Product gallery */
+
+    .product-gallery {
+        grid-column: 1;
+        position: static;
+        width: 100%;
+        min-width: 0;
+    }
+
+    #main-image {
+        max-width: 100%;
+        height: auto;
+        max-height: 380px;
+        object-fit: contain;
+    }
+
+    .thumbnail {
+        width: 40px;
+        height: 40px;
+    }
+
+    /* Disable hover zoom on mobile */
+
+    #zoom-result,
+    #zoom-lens {
+        display: none !important;
+    }
+
+    /* Middle product section */
+
+    .product-details {
+        grid-column: 1;
+        width: 100%;
+        min-width: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .brand-logo img {
+        width: 120px;
+    }
+
+    .product-title {
+        font-size: 20px;
+        line-height: 26px;
+    }
+
+    .delivery-message {
+        font-size: 16px;
+        line-height: 22px;
+    }
+
+    /* Rating popup */
+
+    .rating-popup {
+        left: 0;
+        transform: none;
+        width: min(320px, calc(100vw - 32px));
+        box-sizing: border-box;
+    }
+
+    .rating-popup::before {
+        left: 45px;
+    }
+
+    /* Product specifications */
+
+    .specifications-table {
+        width: 100%;
+    }
+
+    .specifications-table th {
+        width: 48%;
+    }
+
+    /* About this item */
+
+    .about-item {
+        margin-top: 16px;
+    }
+
+    .about-item ul {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    /* HP advertisement */
+
+    .hp-advertisement {
+        margin-right: 0;
+    }
+
+    .hp-ad-card {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .hp-ad-media {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        border-right: none;
+    }
+
+    .hp-ad-details {
+        padding: 12px;
+    }
+
+    /* Delivery sidebar */
+
+    .product-sidebar {
+        grid-column: 1;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .sidebar-ad-image {
+        height: 180px;
+    }
+
+    /* Product carousels */
+
+    .related-products {
+        margin: 16px 12px;
+    }
+
+    .related-header {
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .related-heading {
+        flex-wrap: wrap;
+    }
+
+    .related-heading h2 {
+        font-size: 18px;
+        line-height: 23px;
+    }
+
+    #related-page,
+    #similar-page,
+    #trending-page {
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    .related-carousel {
+        padding: 0;
+    }
+
+    #related-list,
+    #similar-list,
+    #trending-list {
+        display: grid;
+        grid-template-columns: none;
+        grid-auto-flow: column;
+        grid-auto-columns: 160px;
+        gap: 16px;
+        overflow-x: auto;
+        padding-bottom: 12px;
+        scroll-snap-type: x mandatory;
+    }
+
+    .related-card {
+        scroll-snap-align: start;
+    }
+
+    .related-image,
+    .similar-products .related-image {
+        height: 145px;
+    }
+
+    /* Swipe instead of clicking arrows */
+
+    .related-carousel .carousel-arrow {
+        display: none;
+    }
+
+    /* Product description */
+
+    .product-description {
+        margin: 0 12px;
+        padding-top: 16px;
+    }
+
+    .product-description p {
+        margin-left: 0;
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    /* Product information */
+
+    .product-information {
+        margin: 0 12px;
+    }
+
+    .information-grid {
+        grid-template-columns: minmax(0, 1fr);
+        width: 100%;
+        gap: 20px;
+    }
+
+    .info-category summary {
+        font-size: 17px;
+        padding: 12px;
+    }
+
+    .info-table {
+        font-size: 13px;
+        overflow-wrap: anywhere;
+    }
+
+    /* Videos */
+
+    .product-videos {
+        margin: 0 12px;
+        padding-top: 20px;
+    }
+
+    /* Manufacturer */
+
+    .manufacturer-section {
+        margin: 0 12px;
+    }
+
+    .manufacturer-images img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* What's in the box */
+
+    .box-contents {
+        margin: 0 12px;
+    }
+
+    /* Top Brand */
+
+    .top-brand {
+        margin: 0 12px;
+    }
+
+    .brand-benefits {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    /* Footer */
+
+    .footer-links {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .footer-links a {
+        font-size: 12px;
+    }
+
+    .footer-bottom {
+        padding: 20px 12px;
+    }
+
+    .footer-copyright {
+        font-size: 11px;
+        margin-top: 20px;
+    }
+
+    .amazon-footer {
+        margin-bottom: 0;
+    }
+}
