@@ -35,7 +35,15 @@ select,
 textarea {
     font-family: inherit;
 }
-
+.educational-notice {
+    background-color: #fff3cd;
+    color: #664d03;
+    text-align: center;
+    font-size: 12px;
+    line-height: 18px;
+    padding: 8px 12px;
+    border-bottom: 1px solid #e6d59e;
+}
 /* Main navigation bar */
 
 .navbar {
